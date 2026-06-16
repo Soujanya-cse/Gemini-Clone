@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Gemini Clone Banner" />
+  <img src="./banner.png" alt="Gemini Clone Banner" />
 </p>
 
 # Gemini Clone
