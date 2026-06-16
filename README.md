@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.png" alt="Gemini Clone Banner" />
+</p>
+
 # Gemini Clone
 
 💫 A modern AI chatbot built with React, Vite, and the Gemini API.
