@@ -1,19 +1,117 @@
-# React + Vite
+# Gemini Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+💫 A modern AI chatbot built with React, Vite, and the Gemini API.
 
-Currently, two official plugins are available:
+This project replicates the core experience of Gemini, allowing users to interact with an AI assistant through a clean and responsive interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+_Add screenshots of the application here._
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
 
-# Gemini-Clone
-This project is a clone of Gemini using Gemini API
+- AI-powered conversations
+- Real-time response generation
+- Clean and responsive UI
+- Fast performance with Vite
+- Context API for state management
+- Easy Gemini API integration
+
+---
+
+## Tech Stack
+
+- React.js
+- Vite
+- JavaScript
+- CSS
+- Gemini API
+
+---
+
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Soujanya-cse/Gemini-Clone.git
+cd Gemini-Clone
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure the API key
+
+Create a `.env` file in the root directory:
+
+```env
+VITE_GEMINI_API_KEY=your_api_key_here
+```
+
+Get your API key from Google AI Studio.
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+The application will be available at:
+
+```text
+http://localhost:5173
+```
+
+---
+
+## Usage
+
+1. Enter your prompt in the chat input.
+2. Click the send button.
+3. Wait for the AI response.
+4. Continue the conversation naturally.
+
+---
+
+## Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+├── config/
+├── context/
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## Future Enhancements
+
+- Dark mode
+- Voice input
+- Chat history persistence
+- Markdown support
+- Multiple AI model options
+
+---
+
+## Author
+
+**Soujanya Sanjeeva**
+
+GitHub: https://github.com/Soujanya-cse
+
+---
+
+### Built with React ⚛️ and Gemini AI ✨
